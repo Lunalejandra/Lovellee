@@ -1,0 +1,212 @@
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* LOGO */
+.logo img {
+    height: 80px;
+    cursor: pointer;
+    position: absolute;
+    left: 30px; 
+top: 0px;
+}
+
+/* NAV */
+nav {
+    background-color: #b76e79;
+    padding: 25px;
+    display: flex;
+    position: relative;
+}
+
+/* MENÚ PRINCIPAL */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 100px;
+    padding: 0;
+    margin: 0 auto;
+}
+
+.menu li {
+    position: relative;
+    z-index: 1000;
+}
+
+/* LINKS */
+.menu a {
+    text-decoration: none;
+    color: #f4eceb;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+.dropdown {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+    z-index: 1000;
+
+    position: absolute;
+    background-color: #7a4854;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    padding: 10px;
+    border-radius: 8px;
+    min-width: 150px;
+}
+
+/* ESPACIADO ENTRE ITEMS */
+.dropdown li {
+    margin: 8px 0;
+}
+
+.dropdown a {
+    color: white;
+}
+
+.dropdown a:hover {
+    text-decoration: underline;
+}
+
+/* HOVER ANIMADO */
+.menu li:hover .dropdown {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+/* FONDO */
+.firstbackground {
+    background-image: url(lovelle\ new.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 460px;
+}
+
+/* GRID PRODUCTOS */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 3rem 2rem;
+}
+
+/* CARD PRODUCTO */
+.fondoimagen {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    color: #61383e;
+    text-align: center;
+    transition: transform 0.3s;
+    position: relative; /* IMPORTANTE */
+    overflow: hidden;   /* IMPORTANTE */
+}
+
+.fondoimagen:hover {
+    transform: translateY(-10px);
+}
+
+/* IMAGEN con transición suave */
+.fondoimagen img {
+    width: 230px;
+    height: auto;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+/* OSCURECER IMAGEN EN HOVER */
+.fondoimagen:hover img {
+    filter: brightness(80%);
+}
+
+/* CAPA DE TALLAS */
+.tallas {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    
+    background: #61383e;
+    color: white;
+    text-align: left;
+    padding: 15px;
+
+    opacity: 0;
+    transform: translateY(100%);
+    transition: all 0.3s ease;
+}
+
+/* MOSTRAR TALLAS EN HOVER */
+.fondoimagen:hover .tallas {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* BOTONES DE TALLAS */
+.tallas span {
+    margin: 0 5px;
+    padding: 5px 10px;
+    border: 1px solid white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tallas span:hover {
+    background: white;
+    color: black;
+}
+.footer {
+    background-color: #7a4854;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+
+.pagos {
+    display: flex;
+    justify-content: right;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+/* TAMAÑO DE LAS IMÁGENES */
+.pagos img {
+    width: 38px; /* ajusta tamaño */
+    height: 25px;
+    border-radius: 5px;
+}
+
+/* CONTENEDOR DE BOTONES */
+.botones-app {
+    display: flex;
+    justify-content: left;
+    gap: 15px;
+}
+
+/* IMÁGENES */
+.botones-app img {
+    width: 150px;
+    height: auto;
+    cursor: pointer;
+    transition: 0.3s ease;
+    border-radius: 10px;
+}
+
+/* HOVER */
+.botones-app img:hover {
+    transform: scale(1.05);
+    opacity: 0.85;
+}
